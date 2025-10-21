@@ -1,0 +1,30 @@
+# Trabajo De LLMs
+
+
+1. Clonar o copiar el repositorio al equipo.
+
+  ```bash
+git clone  "https://github.com/Emiliojoa/LLMs-via-api.git"
+  ```
+2. Crear y activar un entorno virtual:
+    - Windows:
+      ```
+      python -m venv venv
+      venv\Scripts\activate
+      ```
+    - macOS / Linux:
+      ```
+      python3 -m venv venv
+      source venv/bin/activate
+      ```
+3. Instalar dependencias:
+    ```
+    pip install -r requirements.txt
+    ```
+
+Respuesta de consignas
+-----------------------
+1 . En mi caso elegiria la API de google IA ya que nos brinda de forma gratuita y facil (obviamente con un limite). Para trabajos pequeños en los que querramos utilizar IA sin costo
+
+
+2 . 
